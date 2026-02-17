@@ -1,6 +1,6 @@
 module github.com/nilslice/protolock
 
-go 1.21
+go 1.25.7
 
 require (
 	github.com/emicklei/proto v1.13.2
